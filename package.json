@@ -13,7 +13,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com/nikku/bpmnlint-pack-config.git"
+    "url": "git+https://github.com/nikku/bpmnlint-pack-config.git"
   },
   "keywords": [
     "bpmnlint",
